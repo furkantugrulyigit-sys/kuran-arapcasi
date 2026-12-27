@@ -1,0 +1,194 @@
+# id | corpus anahtarları (LEM/POS) | anlam | örnek ayet=mealdeki ifade ; ek kanıt ayeti=ifade
+# İlk ayet kelime ekranında gösterilir. Her anlam, mealde geçen bir ifadeye dayanır; tools/uret.py bunu denetler.
+allah | {ll~ah/PN | Allah | 1:2=Allah
+rahman | r~aHoma`n/ADJ,r~aHoma`n/N | Rahmân (Allah'ın adı) | 1:3=Rahmân
+rahim | r~aHiym/ADJ,r~aHiym/N | Rahîm, merhametli | 1:3=Rahîm;36:58=merhametli
+ism | {som/N | ad, isim | 96:1=adıyla
+hamd | Hamod/N | hamd, övgü | 1:2=Hamd (övme
+rab | rab~/N | Rab | 1:2=Rabbi
+alemin | Ea`lamiyn/N | âlemler | 1:2=Âlemlerin
+malik | ma`lik/N | mâlik, sahip | 1:4=mâlikidir;36:71=sahip
+yevm | yawom/N,yawom/T | gün | 1:4=gününün
+din | diyn/N | din; hesap | 109:6=dininiz;1:4=hesap
+iyyake | <iy~aA/PRON | ancak seni, yalnız sana | 1:5=Ancak sana
+abede | Eabada/V | ibadet etmek, tapmak | 1:5=ibadet;109:2=tapmam
+istean | {sotaEiynu/V | yardım istemek | 1:5=yardım isteriz
+heda | hadaY/V | doğru yolu göstermek | 1:6=doğru yolu göster
+sirat | Sira`T/N | yol | 1:6=yolu
+mustakim | m~usotaqiym/ADJ,m~usotaqiym/N | doğru, dosdoğru | 1:6=doğru;23:73=dosdoğru
+ellezi | {l~a*iY/REL | o kimse ki, -en / -an | 1:7=kimselerin;107:1=yalanlayanı
+ename | >anoEama/V | nimet vermek | 1:7=nimet verdiğin
+ala | EalaY`/P | üzerine, üstüne | 105:3=üstüne
+gayr | gayor/N | değil, başka | 1:7=değil;7:59=başka
+magdub | magoDuwb/N | gazaba uğramış | 1:7=gazaba uğramışların
+la | laA/NEG,laA/PRO | -mez, değil; (yasakta) -me | 109:2=tapmam;93:9=ezme
+dall | DaA^l~/N | sapmış | 1:7=sapmışların
+kale | qaAla/V | demek, söylemek | 112:1=De ki
+huve | ?huwa/PRON,?hiya/PRON | o | 112:1=O,
+ehad | >aHad/N | bir, tek; hiç kimse | 112:1=birdir;90:7=Kimse
+samed | S~amad/N | Samed (Allah'ın adı) | 112:2=sameddir
+lem | lam/NEG | -medi, -memiş | 112:3=doğurmamış
+velede | walada/V | doğurmak | 112:3=doğurmamış
+kane | kaAna/V | olmak; idi | 112:4=yoktur;51:46=idiler;37:169=olurduk
+kufuv | kufuw/N | denk | 112:4=dengi
+auzu | Eu*o/V | sığınmak | 113:1=sığınırım
+felak | falaq/N | sabah | 113:1=Sabahın
+min | min/P | -den, -dan | 113:2=şerrinden
+serr | $ar~/N | şer | 113:2=şerrinden
+ma | maA/REL,maA/NEG,maA/INTG | şey, -dığı; ne; (olumsuz) -medi | 113:2=Yarattığı şeylerin;111:2=vermedi;101:2=Nedir
+halaka | xalaqa/V | yaratmak | 113:2=Yarattığı
+gasik | gaAsiq/N | karanlığı çöken gece | 113:3=gecenin
+iza | <i*aA/T | -dığı zaman, -ince | 113:3=zaman
+vekabe | waqaba/V | (karanlık) çökmek | 113:3=çöktüğü
+neffasat | n~af~a`va`t/N | üfürükçüler | 113:4=üfürükçülerin
+fi | fiY/P | içinde, -de / -da | 111:5=boynunda
+ukde | Euqodap/N | düğüm | 113:4=düğümlere
+hasid | HaAsid/N | kıskanç kişi | 113:5=kıskanç kişinin
+hasede | Hasada/V | kıskanmak | 113:5=kıskandığı
+nas | n~aAs/N | insanlar | 114:2=İnsanların
+melik | malik/N | hükümdar, mutlak sahip | 114:2=mutlak sahip ve hakimine
+ilah | <ila`h/N | ilâh | 37:4=ilâhınız
+vesvas | wasowaAs/N | şeytan (vesvese veren) | 114:4=şeytanının
+hannas | xan~aAs/ADJ | pusuya çekilen | 114:4=pusuya çekilen
+vesvese | wasowasa/V | vesvese vermek | 114:5=vesvese sokan
+sadr | Sador/N | göğüs, kalp | 114:5=kalplerine;94:1=göğsünü
+cinne | jin~ap/N | cinler | 114:6=cin
+inne | <in~/ACC | şüphesiz, kuşkusuz | 108:1=Kuşkusuz;108:3=şüphesiz
+ata | >aEoTaY`/V | vermek | 108:1=verdik
+kevser | kawovar/N | Kevser | 108:1=Kevser
+salla | Sal~aY`/V | namaz kılmak | 108:2=namaz kıl
+nahare | {noHaro/V | kurban kesmek | 108:2=kurban kes
+sani | $aAni}/N | hınç besleyen | 108:3=hınç besleyendir
+ebter | >abotar/N | sonu kesik | 108:3=sonu kesik
+cae | jaA^'a/V | gelmek | 110:1=gelip
+nasr | naSor/N | yardım | 110:1=yardımı
+feth | fatoH/N | zafer | 110:1=zaferi
+raa | ra'aA/V | görmek | 110:2=gördüğün
+dehale | daxala/V | girmek | 110:2=girmekte
+fevc | fawoj/N | bölük, topluluk | 110:2=bölük
+sebbeha | sab~aHa/V | tesbih etmek | 110:3=tesbih et
+istagfera | {sotagofara/V | mağfiret (bağışlanma) dilemek | 110:3=mağfiret dile
+tevvab | taw~aAb/N | tevbeleri çok kabul eden | 110:3=tevbeleri çok kabul edendir
+eyyuha | >ay~uhaA/N | ey | 109:1=Ey
+kafirun | ka`firuwn/N,ka`fir/N | kâfirler | 109:1=kâfirler
+entum | ?>antumo/PRON,?>antum/PRON,?>antumu/PRON | siz | 109:3=Siz
+abid | EaAbid/N | tapan | 109:4=tapacak
+ene | ?>anaA"/PRON,?>anaA/PRON | ben | 109:4=Ben
+tebbe | tab~a/V | kurumak, yok olmak | 111:1=kurusun
+yed | yad/N | el | 111:1=eli
+eb | >abN/N | baba | 12:8=babamız
+leheb | lahab/N | alev | 111:3=alevli
+agna | >agonaY`/V | fayda vermek | 111:2=fayda
+mal | maAl/N | mal | 111:2=Malı
+kesebe | kasaba/V | kazanmak | 111:2=kazandıkları
+salie | yaSolaY/V | ateşte yanmak | 111:3=ateşte yanacak
+nar | naAr/N | ateş | 111:3=ateşte
+zu | *uw/N | sahibi, -li | 111:3=alevli;3:74=sahibidir
+imrae | {mora>at/N | karısı, kadın | 111:4=karısı
+hammale | Ham~aAlap/N | taşıyıcı | 111:4=taşıyıcı
+hatab | HaTab/N | odun | 111:4=Odun
+cid | jiyd/N | boyun | 111:5=boynunda
+habl | Habol/N | ip | 111:5=ip
+mesed | m~asad/N | hurma lifi | 111:5=hurma lifinden
+kezzebe | ka*~aba/V | yalanlamak | 107:1=yalanlayanı
+zalike | *a`lik/DEM | işte o, bu | 107:2=İşte o;50:20=işte bu
+dea_itmek | yaduE~u/V | itip kakmak | 107:2=itip kakar
+yetim | yatiym/N | yetim | 107:2=yetimi
+hadda | yaHuD~u/V | teşvik etmek | 107:3=teşvik
+taam | TaEaAm/N | yemek, yiyecek | 107:3=doyurmaya;80:24=yediğine
+miskin | misokiyn/N | yoksul | 107:3=Yoksulu
+veyl | wayol/N | yazıklar olsun, vay haline | 107:4=Yazıklar olsun;45:7=Vay haline
+musallin | muSal~iyn/N | namaz kılanlar | 107:4=namaz kılanlara
+hum | ?humo/PRON,?humu/PRON,?hum/PRON | onlar | 107:5=onlar
+an | Ean/P | -den, -dan (uzağa) | 107:5=namazlarını;38:68=ondan
+salat | Salaw`p/N | namaz | 107:5=namazlarını
+sahun | saAhuwn/N | ciddiye almayan | 107:5=ciddiye almazlar
+yurau | yuraA^'u/V | gösteriş yapmak | 107:6=gösteriş yapanlardır
+menea | m~anaEa/V | mâni olmak | 107:7=mâni olurlar
+maun | maAEuwn/N | hayır, yardım | 107:7=hayra
+ilaf | <ila`f/N | kolaylaştırılma | 106:2=kolaylaştırıldığı
+kureys | qurayo$/PN | Kureyş | 106:1=Kureyş
+rihle | riHolap/N | seyahat | 106:2=seyahatleri
+sita | $~itaA^'/N | kış | 106:2=kış
+sayf | S~ayof/N | yaz | 106:2=yaz
+haza | ha`*aA/DEM | bu, şu | 106:3=şu;56:95=bu
+beyt | bayot/N | ev | 106:3=evin
+atame | >aToEama/V | doyurmak | 106:4=doyuran
+cu | juwE/N | açlık | 106:4=açlıktan
+amene | 'aAmana/V | iman etmek; emin kılmak | 106:4=emin kılan;10:63=iman
+havf | xawof/N | korku | 106:4=korkudan
+keyfe | kayof/INTG | nasıl | 105:1=neler;54:16=nasılmış
+feale | faEala/V | yapmak, etmek | 105:1=etti;82:12=yapmakta
+ashab | >aSoHa`b/N | sahipleri, halkı | 105:1=sahiplerine
+fil | fiyl/N | fil | 105:1=fil
+ceale | jaEala/V | yapmak, çevirmek | 105:5=çevirdi;105:2=çıkarmadı;78:6=yapmadık
+keyd | kayod/N | kötü plan, tuzak | 105:2=kötü planlarını;37:98=tuzak
+tadlil | taDoliyl/N | boşa çıkarma | 105:2=boşa
+ersele | >arosala/V | göndermek | 105:3=gönderdi
+tayr | Tayor/N | kuşlar | 105:3=kuşlarını
+ebabil | >abaAbiyl/ADJ | ebâbil | 105:3=ebâbil
+rama | ramaY`/V | atmak | 105:4=atıyordu
+hicare | HijaArap/N | taşlar | 105:4=taşlar
+siccil | sij~iyl/N | pişkin tuğla | 105:4=pişkin tuğladan
+asf | EaSof/N | ekin | 105:5=ekine
+mekul | m~a>okuwl/ADJ | yenilmiş | 105:5=yenilip
+ila | <ilaY`/P | -e, -a (doğru) | 94:8=Rabbine
+men | man/REL,man/COND,man/INTG | kim, kimse | 99:7=Kim;87:14=kimse
+in | <in/COND,<in/NEG | eğer; (illâ ile) yalnızca | 87:9=eğer;35:23=sadece
+seele | sa>ala/V | sormak, istemek | 70:1=istedi;43:9=sorsan
+vecede | wajada/V | bulmak | 93:6=bulup
+en | >an/SUB | -mesi, -mek | 81:28=gitmek
+illa | <il~aA/RES,<il~aA/EXP | ancak; -den başka | 56:79=ancak;27:26=başka
+ard | >aroD/N | yer, yeryüzü | 78:6=yeryüzünü
+kad | qad/CERT | gerçekten, andolsun | 87:14=kuşkusuz;23:1=Gerçekten;23:49=Andolsun
+kavm | qawom/N | kavim, topluluk | 26:160=kavmi;44:22=toplumdur
+alime | Ealima/V | bilmek | 82:12=bilirler
+ayet | 'aAyap/N | âyet; mucize, ibret | 26:2=âyetleridir;79:20=mucizeyi;15:77=ibret
+enne | >an~/ACC | şüphesiz ki, -dığı | 53:42=şüphesiz
+kull | kul~/N | her, bütün | 54:49=her;7:112=Bütün
+summe | vum~/CONJ | sonra | 37:136=sonra
+rasul | rasuwl/N | elçi, peygamber | 26:107=elçiyim
+azab | Ea*aAb/N | azap | 37:38=azabı
+sema | samaA^'/N | gök | 52:9=gök
+nefs | nafos/N | nefis; kişi, kendi | 74:38=nefis;81:14=Kişi;75:14=kendi kendinin
+kefere | kafara/V | inkâr etmek | 88:23=inkâr edene
+sey | $aYo'/N | şey | 54:49=şeyi
+ev | >aw/CONJ | veya, yahut | 96:12=yahut;90:16=veya
+amile | Eamila/V | yapmak, işlemek | 15:93=Yaptıklarından;99:8=işlemişse
+ata_vermek | A^taY/V | vermek | 92:18=veren
+eta | >ataY/V | gelmek | 85:17=geldi
+kitab | kita`b/N | kitap | 31:2=Kitab'ın
+beyne | bayon/LOC,bayon/N | arasında | 55:20=Aralarında
+hakk | Haq~/N | hak, gerçek | 15:64=gerçeği;51:19=hak
+iz | <i*/T | hani, o vakit | 37:140=Hani
+sae | $aA^'a/V | dilemek | 80:22=dilediği
+ulaike | >uwla`^}ik/DEM | işte onlar, bunlar | 90:18=İşte bunlar
+kabl | qabol/N | önce | 15:27=önce
+mumin | mu&omin/N,m~u&omin/N | mümin, iman eden | 37:111=mümin
+lev | law/COND | eğer, -seydi | 37:168=Eğer
+enzele | >anzala/V | indirmek | 12:2=indirdik
+sebil | sabiyl/N | yol | 80:20=yolu
+dea | daEaA/V | çağırmak, yalvarmak | 23:73=çağırıyorsun;54:10=yalvardı
+itteka | {t~aqaY`/V | sakınmak | 26:108=sakının
+emr | >amor/N | emir; iş | 26:151=emrine;20:26=İşimi
+inde | Eind/LOC | yanında, katında | 53:15=yanındadır;38:47=katımızda
+mea | maE/LOC | ile beraber | 26:17=beraber
+bad_kisim | baEoD/N | bir kısmı; birbiri | 52:25=birbirlerine;23:113=kısmı
+lemma | lam~aA/T | -ince, -dığı vakit | 15:61=gelince;69:11=vakit
+hayr | xayor/N | hayır, iyilik; daha hayırlı | 97:3=hayırlıdır;68:12=iyiliği
+erade | >araAda/V | istemek, dilemek | 37:86=istiyorsunuz;85:16=Dilediği
+em | >am/CONJ | yoksa | 37:156=Yoksa
+musa | muwsaY`/PN | Musa | 20:17=Musa
+ittebea | {t~abaEa/V | uymak, takip etmek | 75:18=takip et;54:3=uydular
+dun | duwn/N | -den başka | 36:74=başka
+ahir | A^xir/N | sonraki; ahiret | 53:25=Ahiret;56:14=sonrakilerdendir
+bad | baEod/N | sonra, ardından | 2:56=ardından;24:5=sonra
+kalb | qalob/N | kalp | 26:200=kalplerine
+abd | Eabod/N | kul | 37:111=kullarımızdandır
+ehaze | >axa*a/V | almak, yakalamak | 20:21=Al;69:45=yakalardık
+ehl | >ahol/N | aile, halk | 84:9=ailesine
+ittehaze | {t~axa*a/V | edinmek | 19:88=edindi
+lealle | laEal~/ACC | umulur ki, -sınız diye | 12:2=diye;36:74=umarak
+bel | bal/RET | hayır, aksine | 84:22=Aksine;37:12=Hayır
+rahmet | raHomap/N | rahmet | 21:86=rahmetimize
+zaleme | Zalama/V | zulmetmek | 43:76=zulmetmedik

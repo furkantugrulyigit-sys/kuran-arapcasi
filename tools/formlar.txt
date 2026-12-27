@@ -1,0 +1,21 @@
+# kelime id | kişi=Türkçe gövde+ek (ek kırmızı gösterilir)
+rab | 1S=Rabb+im | 1P=Rabb+imiz | 2MP=Rabb+iniz
+din | 2MP=din+iniz | 3MP=din+leri | 1S=din+im
+yed | 2MS=el+in | 3MS=el+i | 1S=el+im
+mal | 3MS=mal+ı
+ilah | 2MP=ilâh+ınız | 3MS=ilâh+ı
+kavm | 1S=kavm+im | 3MS=kavm+i | 2MS=kavm+in
+nefs | 1S=nefs+im | 3MS=nefs+i | 2MS=nefs+in
+kitab | 3MS=kitab+ı
+kalb | 3MS=kalb+i | 2MS=kalb+in | 1S=kalb+im
+abd | 1P=kul+umuz | 3MS=kul+u
+ehl | 3MS=aile+si | 2MS=aile+n | 1S=aile+m
+emr | 1P=emr+imiz | 3MS=emr+i | 1S=emr+im
+azab | 1S=azab+ım | 3MS=azab+ı
+rasul | 3MS=elçi+si | 1P=elçi+miz | 3MP=elçi+leri
+eb | 1P=baba+mız | 3MP=baba+ları | 2MP=baba+nız
+rahmet | 3MS=rahmet+i | 1P=rahmet+imiz
+sadr | 3MS=göğs+ü | 2MS=göğs+ün | 1S=göğs+üm
+salat | 3MP=namaz+ları | 1S=namaz+ım | 2MS=namaz+ın
+imrae | 3MS=karı+sı | 1S=karı+m | 2MS=karı+n
+beyt | 1S=ev+im | 3MS=ev+i | 2MS=ev+in

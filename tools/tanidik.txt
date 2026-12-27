@@ -1,0 +1,9 @@
+# kelime | corpus anahtarı | Türkçede akla gelen | bu ayetteki anlam | ayet=mealdeki ifade
+fitne | fitonap/N | ara bozma, karışıklık | imtihan, deneme | 64:15=imtihandır
+cariye | jaAriyap/N | kadın hizmetçi, köle | gemi | 69:11=gemide
+sehid | $ahiyd/N | Allah yolunda ölen kişi | şahit, tanık | 50:21=şahitle
+miskin | misokiyn/N | uyuşuk, tembel | yoksul | 107:3=Yoksulu
+ummet | >um~ap/N | bir peygambere inananların tümü | önder (Hz. İbrahim için) | 16:120=önder
+ayet | 'aAyap/N | Kur'an cümlesi | mucize, işaret | 79:20=mucizeyi
+hayr | xayor/N | iyilik, yardım | mal (bu ayette) | 100:8=mal
+evliya | waliY~/N | ermiş kişiler | dostlar | 42:6=dostlar

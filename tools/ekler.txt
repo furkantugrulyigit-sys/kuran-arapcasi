@@ -1,0 +1,14 @@
+# id | tür (on: öne gelir, son: sona gelir) | corpus süzgeci | gösterim | anlam | tek cümlelik anlatım | örnek ayet=mealdeki ifade
+ve | on | w:CONJ+ | وَ | ve | Kelimenin başındaki bu tek harf iki şeyi birbirine bağlar. | 113:5=ve
+fe | on | f:CONJ+,f:REM+,f:RSLT+ | فَ | böylece, hemen ardından | Başa gelir ve öncesine bağlı olarak ne olduğunu söyler. | 105:5=Böylece
+bi | on | bi+ | بِ | ile; -e, -a | Başa gelir, "ile" demektir; bazen "-e, -a" diye çevrilir. | 10:86=rahmetinle
+li | on | l:P+ | لِ | için; -e ait | Başa gelir, bir şeyin kimin için olduğunu söyler. | 108:2=için
+sa | on | sa+ | سَ | -ecek, -acak | Başa gelir ve işin ileride olacağını bildirir. | 111:3=yanacak
+ya | on | ya+ | يَا | ey | Seslenirken kullanılır. | 109:1=Ey
+hu | son | 3MS | ـهُ | onun, onu, ona | Sona gelir, "onun" veya "onu" demektir; bazen "hî" diye okunur. | 111:2=Malı
+ha | son | 3FS | ـهَا | onun, onu (dişil) | Dişil sayılan kelimeler için kullanılan "onun, onu"dur. | 111:5=boynunda
+hum | son | 3MP | ـهُمْ | onların, onları | Sona gelir, birden çok kişiyi anlatır; bazen "him" diye okunur. | 105:2=Onların
+ke | son | 2MS | ـكَ | senin, seni, sana | Sona gelir ve karşıdaki bir kişiye söylenir. | 108:1=sana
+kum | son | 2MP | ـكُمْ | sizin, sizi, size | Sona gelir ve karşıdaki topluluğa söylenir. | 109:6=Sizin
+na | son | 1P | ـنَا | biz, bizim, bizi | Sona gelir, "biz"i anlatır. | 1:6=Bize
+i | son | 1S | ـِي | benim, bana | Sona gelir, "ben"i anlatır. | 20:26=İşimi
