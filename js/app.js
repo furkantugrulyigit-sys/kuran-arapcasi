@@ -327,3 +327,9 @@ synth?.addEventListener?.('voiceschanged', () => { const once = !!sesVar; sesBul
 gunuAc();
 ciz();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+{
+// sayaç: yalnızca "+1" gönderir. Kimlik, çerez, kayıt ya da cihaz bilgisi yollanmaz; cihazda sadece son sayılan gün tutulur.
+const say=ilk=>{if(!location.hostname.endsWith('.github.io')||navigator.webdriver)return;const g=new Date(Date.now()+108e5).toISOString().slice(0,10),yolla=k=>fetch(`https://abacus.jasoncameron.dev/hit/kuran-arapcasi-web/${k}-${g}`,{mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'}).catch(()=>{});
+ let yeni=true;try{yeni=localStorage.getItem('kuran-sayac')!==g;localStorage.setItem('kuran-sayac',g)}catch{}if(ilk||yeni)yolla('giris');if(yeni)yolla('cihaz')};
+say(true);document.addEventListener('visibilitychange',()=>{if(!document.hidden)say(false)});
+}

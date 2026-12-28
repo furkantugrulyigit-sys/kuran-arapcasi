@@ -1,5 +1,5 @@
 // İlk açılışta her şeyi saklar, sonra internetsiz çalışır. Sürüm değişince yenisi indirilir.
-const DEPO = 'kuran-arapcasi-1.0.0';
+const DEPO = 'kuran-arapcasi-1.0.1';
 const DOSYA = ['./', 'index.html', 'manifest.webmanifest', 'css/stil.css', 'js/app.js', 'js/mantik.js', 'js/veri.js', 'js/gunluk.js', 'js/susleme.js',
   'fonts/amiri-400.woff2', 'fonts/amiri-700.woff2', 'fonts/literata.woff2', 'fonts/atkinson.woff2', 'simge/simge.svg', 'simge/simge-180.png', 'simge/simge-192.png', 'simge/simge-512.png', 'simge/simge-maske-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(DEPO).then((c) => c.addAll(DOSYA.map((d) => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting())));

@@ -18,3 +18,5 @@ Sürüm 1.0
 - `python3 tools/uret.py`: `kaynak/` ve `tools/*.txt` dosyalarından `js/veri.js` ile kontrol tablosunu üretir.
 - `npm test`: ayetleri ve mealleri kaynaklarla karakter karakter karşılaştırır, ders kurallarını dener.
 - Yayınlarken `sw.js` içindeki sürümü artırın.
+
+Yayınlanan sürüm, günlük açılış sayısını kişisel veri göndermeden, anonim olarak sayar.
